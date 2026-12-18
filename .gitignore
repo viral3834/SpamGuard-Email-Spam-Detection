@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.vscode/
+spamguard.db
+dataset/
+.env
+*.log
+.DS_Store
